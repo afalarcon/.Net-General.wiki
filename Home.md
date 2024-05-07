@@ -10,7 +10,9 @@ Welcome to the .Net-General wiki!
 
 ***
 Codigo para saber el dia de una fecha entregada
-string fecha = "12-05-2024";
+
+
+     string fecha = "12-05-2024";
      var separadoSplit = fecha.Split("-");
      
      int dia = int.Parse(separadoSplit[0]);
