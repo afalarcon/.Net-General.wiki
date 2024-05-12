@@ -2,5 +2,5 @@
 
 
 
-#Comandos cuando es sin linq
+# Comandos cuando es sin linq
 
