@@ -70,3 +70,18 @@ Uso: docker volume COMMANDO
 - docker volume ls => Permite listar los volumenes
 - docker volume prune => Permite eliminar todos los volúmenes no utilizados
 - docker volume rm => Permite eliminar volúmenes.
+
+## Redes Docker
+Para poder comunicar los contenedores entre ellos se debe habiliar una red Docker
+
+### Principales Tipos de Redes
+
+1. Brigde => proporciona una red interna en el host a travéz de la cual los contenedores se pueden comunicar. Las direcciones IP asignadas en esta red no son accesibles desde fuera del hot. La red "bridge" es la red por defecto de Docker.
+2. HOST => en esta red el contenedor comparte su namespace de red con el host, lo que se traduce en un mejor rendimiento ya que elimina la necesidad de NAT, pero esto tambien provoca conflictos de puertos. Por lo tanto, el contenedor tiene acceso a todas las interfaces de red del host.
+3. OVERLAY => utiliza los túneles de red para la comunicación de contenedores en diferentes hosts. Esto permite que dos contenedores que etén en hosts diferentes se comporten como si se encontraran en el mismo host, ya que hacen túneles de subredes de un host a otro.
+
+Este tipo de red es la utilizada en la orquestación de contenedores distribuidos en diferentes hosts.
+
+
+
+
