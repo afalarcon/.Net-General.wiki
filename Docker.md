@@ -1,4 +1,4 @@
-Comandos mas utilizados para administrar imagenes docker
+## Comandos mas utilizados para administrar imagenes docker
 
 - docker image build => Construye una imagen desde un Dockerfile
 - docker image history => Mostrar el historial de una imagen
@@ -15,7 +15,7 @@ Que es un dockerfile?
 - Son archivos portátiles que pueden compartirse, almacenarse y actualizarse según sea necesario.
 - Las imágenes se componene por N capas, el detalle de las capas se especifican en el archivo DockerFile
 
-Capas - estructura base
+### Capas - estructura base
 1 FROM => Que sistema operativo voy utilizar
 2 COPY => Agregamos archivos desde un directorio
 3 RUN => Construimos la aplicación 
@@ -30,7 +30,7 @@ Capas - estructura base
 
 CLI => Linea de comandos
 
-Comandos para administrar contenedores Docker desde la CLI Uso: docker container COMANDO
+## Comandos para administrar contenedores Docker desde la CLI Uso: docker container COMANDO
 
 - docker container cp => Copiar archivos y carpetas entre el contenedor y el sistema local de archivos
 - docker container create => Crea un nuevo contenedor
