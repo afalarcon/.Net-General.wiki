@@ -51,6 +51,22 @@ CLI => Linea de comandos
 - docker container stop => Detener un contenedor
 - docker container top => Mostrar los procesos en ejecución de un contenedor
 
+## Qué es un Volumen
 
+Un Volumen es una carpeta en el sistema de ficheros del Docker Host y son capaces de sobrevivir al ciclo de vida normal del contenedor.
+permite realizar backup y restar de una app.
 
+Tipos de Volumenes
+1 Data volumes
+ - Anonymous data volumes
+ - Named data volumes
+2 Mounted volumes
 
+## Comandos para administrar volú,emes Docker desde CLI
+Uso: docker volume COMMANDO
+
+- docker volume create => Permite crear un volumen
+- docker volume inspect => Permite mostrar información detallada de los volumenes
+- docker volume ls => Permite listar los volumenes
+- docker volume prune => Permite eliminar todos los volúmenes no utilizados
+- docker volume rm => Permite eliminar volúmenes.
