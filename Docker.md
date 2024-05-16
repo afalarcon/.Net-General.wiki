@@ -28,5 +28,7 @@ Capas - estructura base
 9 ENTRYPOINT => Permite iundicar que el contenedor se ejecutara como un ejecutable
 10 WORKDIR => permite establecer el directorio de trabajo
 
+CLI => Linea de comandos
+
 
 
