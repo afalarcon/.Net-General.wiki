@@ -30,5 +30,27 @@ Capas - estructura base
 
 CLI => Linea de comandos
 
+Comandos para administrar contenedores Docker desde la CLI Uso: docker container COMANDO
+
+- docker container cp => Copiar archivos y carpetas entre el contenedor y el sistema local de archivos
+- docker container create => Crea un nuevo contenedor
+- docker container exec => Ejecutar un comando en un contenedor en ejecución
+- docker container inspect => Muestra información detallada de los contenedores
+- docker container kill => Eliminar contenedores en ejecución
+- docker container logs => Obtiene los logs de un contenedor
+- docker container ls => Listar los contenedores
+- docker container pause => Pausa todos los procesos dentro de un contenedor
+- docker container port => Lista la asignación de puertos
+- docker container prune => Elimina todos los contenedores detenidos
+- docker container rename => Renombrar un contenedor
+- docker container restart => reiniciar un contenedor
+- docker container rm => Eliminar un contenedor
+- docker container run => Ejecutar un comando en un nuevo contenedor
+- docker container start => inicia un contenedor detenido
+- docker container stats => Muestra estadisticas en vivo del uso de recursos
+- docker container stop => Detener un contenedor
+- docker container top => Mostrar los procesos en ejecución de un contenedor
+
+
 
 
