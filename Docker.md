@@ -81,6 +81,19 @@ Para poder comunicar los contenedores entre ellos se debe habiliar una red Docke
 3. OVERLAY => utiliza los túneles de red para la comunicación de contenedores en diferentes hosts. Esto permite que dos contenedores que etén en hosts diferentes se comporten como si se encontraran en el mismo host, ya que hacen túneles de subredes de un host a otro.
 
 Este tipo de red es la utilizada en la orquestación de contenedores distribuidos en diferentes hosts.
+4. NONE =>Es sencillamente que el contenedor no tiene interfaz de red, aunque si que tiene interfaz de loopback. Este modo se utiliza para contenedores que no utilizan la red, como pueden ser contenedores para pruebas que no necesiten comunicación externa o contenedores que pueden sejarse preparados para ser conectados a una red posteriormente.
+
+
+### Comandos para administrar redes Docker desde la CLI uso: docker network COMANDO
+
+- docker network  connect => Permite conectar un contenedor a una red
+- docker network create => Permite crear una red
+- docker network disconnect => Permite desconectar un contenedor de una red
+- docker network inspect => Permite mostrar información detallada de las redes
+- docker network ls => Permite listar las redes
+- docker network prune => Permite eliminar las redes no utilizadas
+- docker network rm => Permite remover una red.
+
 
 
 
