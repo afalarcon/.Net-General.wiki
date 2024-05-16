@@ -95,6 +95,29 @@ Este tipo de red es la utilizada en la orquestación de contenedores distribuido
 - docker network rm => Permite remover una red.
 
 
+## Registro Docker
+ Registro Docker o "Docker Registry" es un repositorio de artefactos donde podemos almacenar imágenes de Docker.
+
+Docker Inc. ofrece un servicio de Registry que solemos usar a diario: Docker Hub. Este servicio se ofrece como SaaS y tiene una capa de uso gratuita.
+
+- Antes de desplegar una imagen al Registro o Docker Hub, es necesario diferenciar una construcción de otra. Sigueindo el concepto de versiones, Docker añade un nuevo concepto llamado eqiquetas (tags).
+
+Por defecto la etiqueta de cada imagen al realizar el proceso de construccion es **latest**
+ - 3.0 (Current)
+  - docker pull mcr.microsoft.com/dotnet/core/aspnet:3.0
+ - 2.1 (LTS)
+  - docker pull mcr.microsoft.com/dotnet/core/aspnet:2.1
+
+### Comandos para administrar el registro Docker desde la CLI uso => docker registry comando
+
+- docker registry events => Permite listar los eventos del registro
+- docker registry history => Permite visualizar el historial de imágenes del registro
+- docker registry info => Premite mostrar información de un registro
+- docker registry inspect => Permite inspeccionar imágenes del registro
+- docker registry joblogs => permite mostrar información de la lista de trabajos del registro
+- docker registry jobs => Permite listar los trabajos del registro
+- docker registry ls => Permite listar las imágenes del registro
+- docker registry rmi => Permite eliminar una imagen del registro
 
 
 
