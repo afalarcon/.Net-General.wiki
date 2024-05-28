@@ -28,5 +28,10 @@ Durante el proceso de diseño de la Arquitectura se tratan y deciden temas impor
 
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/30f0fc00-3042-4504-ad75-a722236b05ce)
 
+### Seleccionar los casos de uso arquitecturalmente importantes
+- Lo importante que es el caso de uso dentro de la lógica de negocio.
+- El desarrollo del caso de uso implica un desarrollo importanbte de la Arquitectura.
+- El desarrollo del caso de uso implica tratar algún requisito de calidad.
+- Lo que se adapte el caso de uso a los objetivos de la iteración
 
 
