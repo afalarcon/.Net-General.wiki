@@ -91,4 +91,7 @@ Para entender mejor la separación
 
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/3427722f-0651-4115-9bf8-9a18cc3adfc2)
 
+### Consideraciones relativos a Pruebas
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/1b94e791-9b6a-4f2e-9430-9eab5182727b)
 
