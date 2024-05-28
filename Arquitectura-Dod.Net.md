@@ -34,4 +34,10 @@ Durante el proceso de diseño de la Arquitectura se tratan y deciden temas impor
 - El desarrollo del caso de uso implica tratar algún requisito de calidad.
 - Lo que se adapte el caso de uso a los objetivos de la iteración
 
+### Realizar un esquema de la aplicación
+- Aplicaciones para dispositivos móviles
+- Aplicaciones de escritorio.
+- Servicios.
+- Aplicaciones web, SPA, etc
+
 
