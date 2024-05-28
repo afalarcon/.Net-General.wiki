@@ -44,3 +44,9 @@ Durante el proceso de diseño de la Arquitectura se tratan y deciden temas impor
 ¿Como identificar los riesgos de la arquitectura?
 Con el entendimiento de los requisitos no funcionales
 
+### crear arquitecturas candidatas
+ criterios
+- ¿Que funcionalidad implementa?
+- ¿ Que riesgos mitiga?
+- ¿ Cumple las restricciones impuestas por el cliente?
+- ¿ Que cuestiones deja al aire?
