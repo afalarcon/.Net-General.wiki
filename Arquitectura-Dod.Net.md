@@ -50,3 +50,11 @@ Con el entendimiento de los requisitos no funcionales
 - ¿ Que riesgos mitiga?
 - ¿ Cumple las restricciones impuestas por el cliente?
 - ¿ Que cuestiones deja al aire?
+
+
+--------------------------------------------------------------------------
+### Desacoplamiento entre componentes
+ El desacoplamiento deberia realizarse entre todos los objetos ( con logica de ejecución y dependencias) pertenecientes a las diferentes capas, pues existen ciertas capas que se deben integrar a la aplicación de una forma desacoplada.
+
+Desacoplamiento entre componentes
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/d074340a-720e-42b6-be43-dc3f26083068)
