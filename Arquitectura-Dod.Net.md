@@ -95,3 +95,30 @@ Para entender mejor la separación
 
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/1b94e791-9b6a-4f2e-9430-9eab5182727b)
 
+#### Principios de Diseño Solid
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/25a3a83a-f9c7-4c36-b227-26f41a681f68)
+
+### Principio de Única Responsabilidad
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/bb88512d-73a7-4744-9504-b084938ea775)
+
+#### Principio Abierto Cerrado
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/a48be8ef-18f4-4b99-bb16-0e83d761f384)
+
+#### Principio de Sustitución de Liskov
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/d73946a2-9834-48c5-a856-020e583bad48)
+
+#### Principio de Segregación de Interfaces
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/321858d5-3d92-4720-96e0-925fedd7be54)
+
+#### Principio de Inversión de Dependencias
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/bf20f289-dfae-4ca3-b218-fcb07b3eed19)
+
+### Otros principios claves de diseño
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/ebe0ddad-b8ed-4023-99c7-a81a3fc432fd)
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/08ed98af-c170-43d8-8951-c6a8afca0fe3)
+
+
+
+
