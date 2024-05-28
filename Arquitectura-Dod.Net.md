@@ -1,3 +1,32 @@
 
 
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/173b79f0-ba1f-479d-9adc-fafe9ee1c319)
+
+### Diseño de la arquitectura
+El diseño de arquitectura juega un rol muy importante en el ciclo de vida de la aplicación, esto puede garantizar el exito de los proyectos.
+
+Durante el proceso de diseño de la Arquitectura se tratan y deciden temas importantes con la finalidad de crear un arquetipo o una plantilla básica de nuestra aplicación, deberiamos resolver las siguientes inquietudes.
+
+- Qué tipo de aplicación se va a construir. (web, RIA, escritorio, etc.)
+- Qué estructura lógica va a tener la aplicación (N-capas, Copmponentes. etc)
+- Qué estructura física va a tener la aplicación (Cliente/Servidor, N-Tier, etc)
+- Qué riesgos hay que afrontar y cómo hacerlo.(Seguridad, Rendimiento, Interoperabilidad, Mantenibilidad, etc)
+- Qué tecnologías vamos a usar (ECF, WPF, Web Api, Dapper, Entity Framework,.Net Core, JWT, etc)
+
+### Requisitos Previos
+- Casos de uso o historias de usuario
+- Requisitos funcionales y no funcionales
+- restricciones tecnológias y de diseño en general
+- Entorno de despliegue propuesto.
+
+### Etapas del Proceso
+1. Identificar los objetivos de la iteración
+2. Seleccionar los casos de uso importantes
+3. Realizar un esquema de la aplicación
+4. Identificar los principales riesgos.
+5. crear arquitecturas candidatas.
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/30f0fc00-3042-4504-ad75-a722236b05ce)
+
+
+
