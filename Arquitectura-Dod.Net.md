@@ -61,7 +61,7 @@ Desacoplamiento entre componentes
 
 ### Principales Técnicas
 
-- Inversión de control (loC)
+- Inversión de control (IoC)
 - Inyección de dependencias (DI)
 - Interfaces de Servicios Distribuidos Para consumo/acceso remoto a capas)
 
@@ -71,3 +71,19 @@ El uso correcto de las técnicas, gracias al desacoplamiento que aportan, potenc
 - Posibilidad de uso de STUBS/MOLES y MOCKS en pruebas unitarias.
 
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/93d8f416-081e-4ba8-ad69-656986e276d7)
+
+
+### Patrón de Inversión de Control(IOC)
+Consiste en delegar a un componente o fuente externa, la funcion de seleccionar un tipo de implementación concreta de las dependencias de nuestras clases. en definitiva, este patrón describe técnicas para soportar una arquitectura tipo "pug-in".
+
+## Patrón Inyección de Dependencias (DI)
+Tipicamente el "Contenedor Di" es proporcionado por un framework externo a la aplicación ( Como Unity, CastleWindsor, Spring.Net, etc) por lo cual en la aplicación tambien se utilizara inversion de control al ser el contenedor (almacenado en una biblioteca) quien invoque el código de la aplicación.
+
+las técnicas de inyección de instancias de objetos son:
+-Inyección de interfaz, inyección de construtor.
+- Inyección de propiedad (setter) e inyección de llamada a método
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/4718d7c9-e021-4362-b23e-bcb6043935a2)
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/e213bd85-3cd3-4f3c-bf9d-b4c167eb2de9)
+
+
