@@ -86,4 +86,9 @@ las técnicas de inyección de instancias de objetos son:
 
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/e213bd85-3cd3-4f3c-bf9d-b4c167eb2de9)
 
+### Conceptos de Capas "Layers" & Niveles "Tiers"
+Para entender mejor la separación 
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/3427722f-0651-4115-9bf8-9a18cc3adfc2)
+
 
