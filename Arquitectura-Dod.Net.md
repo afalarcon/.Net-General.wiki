@@ -120,5 +120,24 @@ Para entender mejor la separación
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/08ed98af-c170-43d8-8951-c6a8afca0fe3)
 
 
+## Principales Estilo de Arquitecturas
+
+- n Niveles - arquitectura tradicional para aplicaciones empresariales.
+- Web-Cola-Trabajo: es adecuada para dominios relativamente sencillos con algunas tareas que consumen muchos recursos.
+- Microservicios: se compone de muchos servicios pequeños e independientes. cada servicio implementa una sola función empresarial . los servicios están acoplados de forma flexible y se comunican a través de contratos de Api.
+Una arquitectura de microservicios es más compleja a la hora de compilar y administrar. -> Cultura DevOps
+-CQRS => Segregación de responsabilidades de consultas y comandos, separa las operaciones de lectura y escritura en modelos independientes. Esto permite aislar las partes del sistema que actualizan los datos de las partes que leen los datos.
+Se deberia tenerlo en cuenta para dominios colaborativos en los que muchos usuarios acceden a los mismos datos.
+
+-Arquitectura basada e3n Eventos: Usa un modelo de publicación -suscripción (pub-sub), en el que los productorres publican eventos y los consumidores se suscriben a ellos. Los productores son independientes de los consumidores y estos, a su vez, son independientes entre si. Se deberia tenerlo en cuenta para aplicaciones que consumen y procesan un gran volumen de datos con una latencia muy baja.
+
+
+### Definicion de Arquitectura Orientada al Dominio (DDD)
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/0bb11bab-9102-4f18-97d8-8b2a8c4c4d64)
+
+
+
+
 
 
