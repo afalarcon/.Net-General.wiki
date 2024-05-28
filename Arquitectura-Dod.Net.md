@@ -40,4 +40,7 @@ Durante el proceso de diseño de la Arquitectura se tratan y deciden temas impor
 - Servicios.
 - Aplicaciones web, SPA, etc
 
+### Identificar los principales riesgos y definir una solución
+¿Como identificar los riesgos de la arquitectura?
+Con el entendimiento de los requisitos no funcionales
 
