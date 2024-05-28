@@ -58,3 +58,16 @@ Con el entendimiento de los requisitos no funcionales
 
 Desacoplamiento entre componentes
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/d074340a-720e-42b6-be43-dc3f26083068)
+
+### Principales Técnicas
+
+- Inversión de control (loC)
+- Inyección de dependencias (DI)
+- Interfaces de Servicios Distribuidos Para consumo/acceso remoto a capas)
+
+El uso correcto de las técnicas, gracias al desacoplamiento que aportan, potencia los siguientes puntos:
+
+- Posibilidad de sustitución, en tiempo de ejecución, de capas/módulos actuales por otros diferentes ( con mismos interfaces y similar comportaminto), sin que impacte a la aplicación.
+- Posibilidad de uso de STUBS/MOLES y MOCKS en pruebas unitarias.
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/93d8f416-081e-4ba8-ad69-656986e276d7)
