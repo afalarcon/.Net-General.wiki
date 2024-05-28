@@ -137,6 +137,21 @@ Se deberia tenerlo en cuenta para dominios colaborativos en los que muchos usuar
 ![image](https://github.com/afalarcon/.Net-General/assets/65568430/0bb11bab-9102-4f18-97d8-8b2a8c4c4d64)
 
 
+#### Microservicio (DDD)
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/c2af7568-4aea-47bd-8c5c-9ce9407b29b7)
+
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/4ccddece-928a-4343-aa90-111a00aa87a0)
+
+### Niveles en Microservicios de DDD
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/cf250984-309b-41c5-8d30-72440d098223)
+
+-Nivel de Aplicación => van todas las cuestiones tecnicas captura de exceptiones tranformacion de objetos por DTO principal invocar los niveles inferiores
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/b828a067-34c2-4cd4-8b35-d5bd9b4e2014)
+
+- Nivel de Modelo de Dominio
+![image](https://github.com/afalarcon/.Net-General/assets/65568430/2c6d3f97-5709-4800-96eb-caf1ff6a558e)
+
 
 
 
