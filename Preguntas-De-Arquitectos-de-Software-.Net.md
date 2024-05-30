@@ -12,7 +12,11 @@
 
 - porque utilizar finally 
 
-- cuales son las inyecciones de .net 
+- **cuales son las ciclos de vida en los servicios inyecciones de .net **
+  - Transient => Tiempo mas corto de vida que se le da a un servicio, se entrega una instancia distinta en cada peticion
+  - Scoped => el tiempo de vida de la clase instanciada va a ser durante toda la peticion HTTP
+  - Singleton => Tiempo de vida de la intancia del servicio va a ser durante todo el tiempo de la instancia repositorio en memoria, durante todo el tiempo de ejecución de la instancia.
+
 
 - Consistencia Virtual
 
