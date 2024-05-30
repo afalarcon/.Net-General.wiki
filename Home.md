@@ -46,3 +46,6 @@ Codigo para saber el dia de una fecha entregada
          result="Domingo";
          break;
      }
+
+
+##### Model Binding
